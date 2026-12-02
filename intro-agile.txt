@@ -1,0 +1,4 @@
+Project Board
+I created this board to break down and prioritize the tasks for building a new personal portfolio website. All tasks are organized in execution order across the Now, Next, and Later columns to track progress from initial setup to deployment.
+Public Trello Board Link:
+[https://trello.com/invite/b/6b06058c7bdc7ab08e35a93e/ATTIf4bfbc7c9cda73e2e57a15f50b5912f8EF7F6099/personal-portfolio-website
